@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""Setup script for SEO Keyword Finder package."""
+
+from setuptools import setup, find_packages
+
+setup(
+    name="seo-keyword-finder",
+    version="1.0.0",
+    description="AI-Powered Low Competition Keyword Research Tool",
+    long_description=open("README.md").read(),
+    long_description_content_type="text/markdown",
+    author="Usama Sarwar",
+    author_email="contact@usama.dev",
+    url="https://github.com/UsamaSarwar/seo-keyword-finder",
+    package_dir={"": "src"},
+    packages=find_packages(where="src"),
+    python_requires=">=3.8",
+    install_requires=[
+        "jupyter>=1.0.0",
+        "numpy>=1.21.0",
+        "pandas>=1.3.0",
+        "requests>=2.25.1",
+        "beautifulsoup4>=4.9.3",
+        "lxml>=4.6.3",
+        "openai>=1.0.0",
+        "python-dotenv>=0.19.0",
+        "matplotlib>=3.4.2",
+        "seaborn>=0.11.1",
+        "plotly>=5.0.0",
+        "ipywidgets>=7.6.3",
+        "openpyxl>=3.0.7",
+        "selenium>=4.0.0",
+        "webdriver-manager>=3.8.0",
+        "nltk>=3.6.2",
+        "scikit-learn>=1.0.0",
+        "tqdm>=4.61.2",
+    ],
+    extras_require={
+        "dev": [
+            "pytest>=6.0",
+            "pytest-cov>=2.0",
+            "black>=21.0",
+            "flake8>=3.8",
+            "mypy>=0.800",
+        ],
+        "notebook": [
+            "jupyter>=1.0.0",
+            "ipywidgets>=7.6.3",
+        ],
+    },
+    entry_points={
+        "console_scripts": [
+            "seo-keyword-finder=seo_keyword_finder.cli:main",
+        ],
+    },
+    classifiers=[
+        "Development Status :: 4 - Beta",
+        "Intended Audience :: Developers",
+        "Intended Audience :: Marketing",
+        "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+        "Topic :: Scientific/Engineering :: Information Analysis",
+        "License :: OSI Approved :: MIT License",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.8",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Operating System :: OS Independent",
+    ],
+    keywords="seo keywords research google scraping ai competition analysis",
+    license="MIT",
+    include_package_data=True,
+    zip_safe=False,
+)

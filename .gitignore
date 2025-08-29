@@ -1,0 +1,111 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/  
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+notebooks/.ipynb_checkpoints
+
+# Environment variables
+.env
+config/.env
+
+# Output files
+*.csv
+*.xlsx
+*.html
+keywords_*.csv
+keywords_*.xlsx
+dashboard_*.html
+data/keywords_*.csv
+data/keywords_*.xlsx
+data/dashboard_*.html
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Chrome driver
+chromedriver*
+
+# Large data files
+data/*.db
+data/*.sqlite
+data/large_datasets/
+
+# Model files
+*.pkl
+*.pickle
+models/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+.coverage.*
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Testing
+.tox/
+.coverage
+.coverage.*
+.pytest_cache/
+cover/
+
+# Node modules (if any JS dependencies)
+node_modules/
